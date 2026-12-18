@@ -8,11 +8,11 @@ plugins {
 }
 
 android {
-    namespace = "com.crdroid.gamespace"
+    namespace = "com.losp.gamespace"
     compileSdk = 36
 
     defaultConfig {
-        applicationId =  "com.crdroid.gamespace"
+        applicationId =  "com.losp.gamespace"
         minSdk = 36
         targetSdk = 36
         versionCode = 100
