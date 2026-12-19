@@ -1,7 +1,7 @@
 <img src="./ic_launcher.svg" width="48" alt="GameSpace icon"> GameSpace
 =========
 
-GameSpace by crDroid Team is in-game dashboard and an open alternative to Google's Game Dashboard.
+GameSpace for LOSP, originally developed by the crDroid Team, is an in-game dashboard and an open alternative to Google's Game Dashboard.
 It builds on the Android Game Mode API and adds a game overlay, per-session system tweaks and
 gaming stats. It started from chaldeaprjkt's GameSpace and has since been rewritten with Material 3
 Expressive and lot of new features.
@@ -48,7 +48,7 @@ Expressive and lot of new features.
 
 ## Requirements
 
-GameSpace is a privileged system app. It needs crDroid's framework support for game detection and
+GameSpace is a privileged system app. It needs LOSP's framework support for game detection and
 SystemUI's screen recording requests.
 
 ## License
