@@ -18,8 +18,8 @@
 # Gson: models serialized to Settings / SharedPreferences.
 # Field names are the persisted JSON keys, so they must never change.
 # ---------------------------------------------------------------------------
--keep class com.crdroid.gamespace.data.SessionState { *; }
--keep class com.crdroid.gamespace.gamebar.mapper.TapMapping { *; }
+-keep class com.losp.gamespace.data.SessionState { *; }
+-keep class com.losp.gamespace.gamebar.mapper.TapMapping { *; }
 
 # TypeToken anonymous subclasses need their generic signature at runtime.
 -keep,allowobfuscation,allowshrinking class com.google.gson.reflect.TypeToken
@@ -47,7 +47,7 @@
     public <init>(android.content.Context, android.util.AttributeSet, int);
     public <init>(android.content.Context, android.util.AttributeSet, int, int);
 }
--keep class com.crdroid.settings.preferences.** { *; }
+-keep class com.losp.settings.preferences.** { *; }
 
 # Fragments can be re-instantiated by FragmentManager by class name.
 -keep public class * extends androidx.fragment.app.Fragment {

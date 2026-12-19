@@ -23,7 +23,7 @@ android_app {
         "gson",
         "hilt_android",
         "org.lineageos.platform.internal",
-        "com.crdroid.apps.resources",
+        "com.losp.apps.resources",
         "androidx.activity_activity-compose",
         "androidx.compose.animation_animation",
         "androidx.compose.animation_animation-core",
@@ -57,22 +57,22 @@ android_app {
     },
 
     required: [
-        "default-permissions_com.crdroid.gamespace.xml",
-        "privapp_whitelist_com.crdroid.gamespace.xml",
+        "default-permissions_com.losp.gamespace.xml",
+        "privapp_whitelist_com.losp.gamespace.xml",
     ],
 }
 
 prebuilt_etc_xml {
-    name: "default-permissions_com.crdroid.gamespace.xml",
-    src: "default-permissions_com.crdroid.gamespace.xml",
+    name: "default-permissions_com.losp.gamespace.xml",
+    src: "default-permissions_com.losp.gamespace.xml",
     system_ext_specific: true,
     filename_from_src: true,
     sub_dir: "default-permissions",
 }
 
 prebuilt_etc_xml {
-    name: "privapp_whitelist_com.crdroid.gamespace.xml",
-    src: "privapp_whitelist_com.crdroid.gamespace.xml",
+    name: "privapp_whitelist_com.losp.gamespace.xml",
+    src: "privapp_whitelist_com.losp.gamespace.xml",
     system_ext_specific: true,
     filename_from_src: true,
     sub_dir: "permissions",
